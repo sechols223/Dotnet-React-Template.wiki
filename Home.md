@@ -1,5 +1,4 @@
 Welcome to the Dotnet-React-Template wiki!
 
-<a href="../Frontend">Frontend</a>
-<br />
-<a href="../Backend">Backend</a>
+- [Frontend](https://github.com/sechols223/Dotnet-React-Template/wiki/Frontend)
+- [Backend](https://github.com/sechols223/Dotnet-React-Template/wiki/Backend)
