@@ -1,5 +1,5 @@
 [Home](https://github.com/sechols223/Dotnet-React-Template/wiki)
-### Libraries
+## Libraries
 - Entity Framework Core
 - Automapper
 - Fluent Validation
